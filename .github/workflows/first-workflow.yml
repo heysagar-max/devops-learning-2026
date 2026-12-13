@@ -1,0 +1,20 @@
+name: First DevOps Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello DevOps! My first GitHub Actions workflow"
+
+      - name: Show Date
+        run: date
+
+      - name: Check Linux
+        run: uname -a
